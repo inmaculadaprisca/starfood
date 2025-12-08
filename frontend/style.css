@@ -1,0 +1,293 @@
+/* ================================
+    RESET
+================================ */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #fafafa;
+    color: #222;
+}
+
+/* ================================
+    CONTENEDOR PRINCIPAL
+================================ */
+.contenedor {
+    width: 100%;
+    padding: 20px;
+}
+
+/* ================================
+    HEADER
+================================ */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 90%;
+    margin-inline: auto;
+    padding: 10px 0;
+}
+
+.logo p {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #ff6d00;
+}
+
+/* icono menú hamburguesa */
+.hamburguesa img {
+    width: 40px;
+    cursor: pointer;
+    border-radius: 10px;
+}
+
+/* MENU OCULTO EN MOVIL */
+.menu {
+    display: none;
+}
+
+/* Estilos del menú en grande */
+.menu ul {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+
+.menu ul li a {
+    text-decoration: none;
+    color: #222;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.menu ul li a:hover {
+    color: #ff6d00;
+}
+
+/* ================================
+    PRESENTACIÓN
+================================ */
+.presentacion {
+    margin-top: 30px;
+    text-align: center;
+}
+
+.informacion h1 {
+    font-size: 40px;
+    color: #ff6d00;
+    margin-bottom: 15px;
+}
+
+.informacion-texto p {
+    font-size: 18px;
+}
+
+/* Imagen presentación */
+.presentacion--imagen img {
+    width: 100%;
+    max-width: 330px;
+    margin-top: 25px;
+    border-radius: 20px;
+    object-fit: cover;
+
+    /* efecto sombra */
+    filter: drop-shadow(0 8px 20px rgba(0,0,0,0.35));
+    transition: transform 0.3s ease;
+}
+
+.presentacion--imagen img:hover {
+    transform: scale(1.05);
+}
+
+/* ================================
+    SECCIÓN COMIDA
+================================ */
+.comida {
+    margin-top: 50px;
+}
+
+.comida--titulo {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 25px;
+    color: #333;
+}
+
+/* contenedor de platos */
+.platos {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 25px;
+}
+
+/* tarjeta de plato */
+.plato {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.plato:hover {
+    transform: translateY(-5px);
+}
+
+/* imagen del plato */
+.plato img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 15px;
+    margin-bottom: 15px;
+}
+
+/* titulo del plato */
+.plato h1 {
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+/* texto */
+.plato p {
+    font-size: 15px;
+    color: #555;
+    margin-bottom: 15px;
+}
+
+/* precio + botón */
+.plato--info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.plato--info p {
+    font-size: 18px;
+    font-weight: bold;
+    color: #ff6d00;
+}
+
+/* botón agregar */
+.plato--info button {
+    background-color: #ff6d00;
+    color: #fff;
+    border: none;
+    padding: 8px 15px;
+    font-size: 18px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.plato--info button:hover {
+    transform: scale(1.1);
+    background-color: #e65c00;
+}
+
+/* ================================
+    RESPONSIVE
+================================ */
+
+/* TABLET */
+@media (min-width: 600px) {
+    .platos {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .presentacion--imagen img {
+        max-width: 450px;
+    }
+}
+
+/* PANTALLA GRANDE */
+@media (min-width: 992px) {
+    .menu {
+        display: block;
+    }
+
+    .hamburguesa {
+        display: none;
+    }
+
+    .platos {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .presentacion {
+        text-align: left;
+        display: flex;
+        align-items: center;
+        gap: 40px;
+        justify-content: space-between;
+    }
+
+    .presentacion--imagen img {
+        max-width: 600px;
+    }
+}
+
+/* EXTRA GRANDE */
+@media (min-width: 1200px) {
+    .platos {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+/* Fondo oscuro */
+.modal {
+    display: none; 
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.6);
+    justify-content: center;
+    align-items: center;
+    z-index: 999;
+}
+
+/* Caja del modal */
+.modal {
+    display: flex;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.5);
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    background-color: bisque;
+    padding: 20px;
+    border-radius: 10px;
+    width: 90%;
+    max-width: 400px;
+    position: relative;
+}
+
+.btn-cerrar {
+    margin-top: 10px;
+    background-color: orangered;
+    color: bisque;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.btn-cerrar:hover {
+    background-color: darkorange;
+}

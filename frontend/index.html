@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STARFOOD</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="contenedor">
+        
+        <!-- HEADER -->
+        <header class="header">
+            <div class="logo">
+                <p>STAR<span>FOOD</span></p>
+            </div>
+
+            <div class="hamburguesa">
+                <img src="imagenes/Hamburguesas de carne jugosa sobre un fondo negro_ _ Foto Premium.jpeg" alt="Menu hamburguesa">
+            </div>
+
+            <nav class="menu">
+                <ul class="navegacion">
+                    <li><a href="#">Inicio</a></li>
+                    <li><a href="#">Menu</a></li>
+                    <li><a href="#">Servicios</a></li>
+                    <li><a href="#">Nosotros</a></li>
+                    <li><a href="#">Galeria</a></li>
+                    <li><a href="#">Iniciar Sesión</a></li>
+                    <li><a href="#" id="btn-registrar">Registrar</a></li>
+
+                </ul>
+            </nav>
+        </header>
+
+        <!-- PRESENTACION -->
+        <aside class="presentacion">
+            <div class="informacion">
+                <h1>Ordena tu comida</h1>
+            </div>
+
+            <div class="informacion-texto">
+                <p>Hola, nuestra deliciosa comida está esperando por ti,</p>
+                <p>Siempre estamos cerca de ti con comida fresca.</p>
+            </div>
+
+            <div class="informacion--boton">
+                <!-- Aquí puedes poner un botón después -->
+            </div>
+
+            <div class="presentacion--imagen">
+                <img src="imagenes/hamburgues.jpeg" alt="imagen presentacion">
+            </div>
+        </aside>
+
+        <!-- MENU DE COMIDA -->
+        <main class="comida">
+            <h2 class="comida--titulo">Platos populares</h2>
+
+            <div class="platos">
+
+                <!-- PLATO 1 -->
+                <article class="plato">
+                    <img src="imagenes/patatas fritas.jpeg" alt="Hamburguesa">
+                    <h1>Hamburguesa de carne</h1>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Iusto provident, obcaecati distinctio tempore assumenda.</p>
+                    <div class="plato--info">
+                        <p>5$</p>
+                        <button type="button">+</button>
+                    </div>
+                </article>
+
+                <!-- PLATO 2 -->
+                <article class="plato">
+                    <img src="imagenes/descargar (6).jpeg" alt="Patatas fritas">
+                    <h1>Patatas fritas</h1>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Iusto provident, obcaecati distinctio tempore assumenda.</p>
+                    <div class="plato--info">
+                        <p>3$</p>
+                        <button type="button">+</button>
+                    </div>
+                </article>
+
+                <!-- PLATO 3 -->
+                <article class="plato">
+                    <img src="imagenes/Aros de cebolla.jpeg" alt="Aros de cebolla">
+                    <h1>Aros de cebolla</h1>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Iusto provident, obcaecati distinctio tempore assumenda.</p>
+                    <div class="plato--info">
+                        <p>4$</p>
+                        <button type="button">+</button>
+                    </div>
+                </article>
+
+                <!-- PLATO 4 -->
+                <article class="plato">
+                    <img src="imagenes/descargar (7).jpeg" alt="Pizza familiar">
+                    <h1>Pizza familiar</h1>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Iusto provident, obcaecati distinctio tempore assumenda.</p>
+                    <div class="plato--info">
+                        <p>12$</p>
+                        <button type="button">+</button>
+                    </div>
+                </article>
+
+            </div><!-- fin platos -->
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+
+    <!-- MODAL REGISTRO -->
+<div id="modal-registrar" class="modal">
+    <div class="modal-contenido">
+        <h2>Crear Cuenta</h2>
+
+        <form id="form-registro">
+            <label>Nombre:</label>
+            <input type="text" required>
+
+            <label>Email:</label>
+            <input type="email" required>
+
+            <label>Contraseña:</label>
+            <input type="password" required>
+
+            <button type="submit" class="btn-guardar">Registrar</button>
+            <button type="button" id="cerrar-modal" class="btn-cerrar">Cerrar</button>
+        </form>
+    </div>
+</div>
+
+
+
+</body>
+</html>
